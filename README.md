@@ -22,7 +22,7 @@ notebooks/02_feature_engineering  — Feature engineering & preprocessing
 notebooks/03_modeling.ipynb       — Model training, tuning, evaluation
  
 ## How to Run
-git clone https://github.com/yourusername/churn-prediction
+git clone https://github.com/Kay-Lander/churn-prediction
 cd churn-prediction
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
